@@ -63,6 +63,14 @@
             <ingredient name="drinkJarEmpty" count="1"/>
         </recipe>
 
+        <recipe name="foodCanStock" count="1" craft_time="15" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+            <ingredient name="foodRawMeat" count="1"/>
+            <ingredient name="resourceBone" count="1"/>
+            <ingredient name="foodCropMushrooms" count="1"/>
+            <ingredient name="resourcePotassiumNitratePowder" count="1"/>
+            <ingredient name="drinkJarEmpty" count="1"/>
+        </recipe>
+
         <recipe name="foodCanTuna" count="1" craft_time="15" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
             <ingredient name="foodGrilledMeat" count="1"/>
             <ingredient name="resourceBone" count="1"/>
