@@ -49,7 +49,7 @@
                 <passive_effect name="ModSlots" operation="base_set" value="0"/>
                 <!--<passive_effect name="RoundsPerMinute" operation="base_set" value="450"/>
                 <passive_effect name="RoundRayCount" operation="base_set" value="8"/>-->
-                <passive_effect name="BurstRoundCount" operation="base_set" value="1000"/>
+                <passive_effect name="BurstRoundCount" operation="base_set" value="0"/>
                 <passive_effect name="SpreadDegreesVertical" operation="base_set" value="0"/>
                 <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="0"/>
                 <passive_effect name="SpreadMultiplierAiming" operation="base_set" value="0"/>
