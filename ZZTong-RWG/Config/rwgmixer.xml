@@ -1,5 +1,11 @@
 ﻿<rwgmixer>
     <!-- **************************************************************
+        Wrap cities with residential instead of Rural...
+    ****************************************************************-->
+
+    <set xpath="/rwgmixer/township[@name='city']/property[@name='outskirt_district']/@value">residential, .8</set>
+
+    <!-- **************************************************************
         Trader numbers...
     ****************************************************************-->
 
@@ -32,7 +38,6 @@
     <remove xpath="/rwgmixer/world[@name='medium']/property[@class='oldwest']"></remove>
     <remove xpath="/rwgmixer/world[@name='large']/property[@class='oldwest']"></remove>
 
-
     <append xpath="/rwgmixer/world[@name='tiny']">
         <property class="oldwest">
             <property name="count" value="1, 1, 1"/>
@@ -57,7 +62,7 @@
     <append xpath="/rwgmixer/world[@name='large']">
         <property class="oldwest">
             <property name="count" value="1, 1, 1"/>
-            <property name="tiles" value="4, 8"/>
+            <property name="tiles" value="4, 5"/>
         </property>
     </append>
 
